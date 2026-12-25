@@ -1,5 +1,7 @@
 # Arquitectura AWS Multi-AZ de 3 Capas con Terraform
 
+![Terraform CI](https://github.com/moonmaker-io/aws-multi-az-terraform/actions/workflows/terraform-ci.yml/badge.svg)
+
 Proyecto modular de Infraestructura como Código (IaC) que despliega una arquitectura web de 3 capas, altamente disponible y segura en AWS usando **Terraform**, diseñada bajo los principios del **AWS Well-Architected Framework** y optimización de costos (FinOps).
 
 ## Descripción General de la Arquitectura
