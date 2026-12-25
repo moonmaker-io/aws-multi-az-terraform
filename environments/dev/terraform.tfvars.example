@@ -1,0 +1,6 @@
+aws_region         = "us-east-1"
+project_name       = "multi-az-web"
+environment        = "dev"
+enable_nat_gateway = false
+rds_multi_az       = false
+db_password        = "CHANGE_ME_STRONG_PASSWORD_123!"
